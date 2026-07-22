@@ -8,7 +8,7 @@ toggles an onboard LED, and playback volume can be adjusted live over the
 serial console.
 The sensor does not allow reliable operation in the outside world.
 
-<img src="assets/pointer.JPG" alt="pointer project overview" style="width: 400px; max-width: 100%;">
+<img src="images/pointer.JPG" alt="pointer project overview" style="width: 400px; max-width: 100%;">
 
 ## Features
 
